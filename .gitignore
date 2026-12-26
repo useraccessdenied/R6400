@@ -1,0 +1,9 @@
+/openwrt/
+/freshtomato-arm/
+/egc112-broadcom/
+/firmware/
+/recovery-kit/
+/recovery-kit.zip
+/bootlog.txt
+/build-env/*.log
+/build-env/build-tailscale.sh

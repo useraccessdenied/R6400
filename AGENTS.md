@@ -1,5 +1,5 @@
 # Summary
-This is an OpenWRT porting project for Netgear R6400 (v1) router. OpenWRT does not have support for Netgear R6400, neither for v1, nor for v2. But it has support for similar Netgear Routers like R6300, R6350, R6700v2. FreshTomato has support for R6400 and other netgear routers. The goal is to build a working OpenWRT firmware for Netgear R6400.
+This is an OpenWRT porting project for Netgear R6400 (v1) router. OpenWRT `main` supports Netgear R6400 v1 and v2 (since late 2026); the 25.12 releases do not. But it has support for similar Netgear Routers like R6300, R6350, R6700v2. FreshTomato has support for R6400 and other netgear routers. The goal is to build a working OpenWRT firmware for Netgear R6400.
 
 OpenWRT strictly adheres to using foss drivers. Freshtomato allows use of closed source drivers. I am ok with using non-proprietary drivers if it means I get a working device. I want to use OpenWRT for its ecosystem and rich support.
 
@@ -11,10 +11,10 @@ OpenWRT strictly adheres to using foss drivers. Freshtomato allows use of closed
 
 # Firmwares
 - The `openwrt` folder contains the OpenWRT source code downloaded from `https://git.openwrt.org/openwrt/openwrt.git`.
-- OpenWRT tag checked out is `v24.10.5`.
+- OpenWRT branch checked out is `main` (b1a5dd51, 2026-12-25).
 - The `freshtomato-arm` firmware contains the Freshtomato firmware downloaded from github.
 - The Freshtomato checked out is `2025.5`.
-- Both are git sparse copies using `--depth=1`.
+- Both are shallow clones (`openwrt` since 2026-10-01, FreshTomato `--depth=1`).
 
 # Environment
 - The Host OS is Arm64 Ubuntu 24.04 LTS

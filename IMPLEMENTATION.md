@@ -1,5 +1,16 @@
 # Netgear R6400 (v1) OpenWRT Implementation
 
+> **Obsolete (2026-12-26).** OpenWrt `main` supports this router as `netgear_r6400-v1`. Do not use the files in `R6400/`; they are kept for reference.
+>
+> Defects in our port compared with the merged one:
+> - Switch (`&srab`) never enabled and no port labels, so no Ethernet.
+> - No `02_network`, `01_leds` or `platform.sh` entries (network/MAC setup, LED config, sysupgrade board check).
+> - No USB VBUS regulator (GPIO 0).
+> - WPS LED is GPIO 10 and Wi-Fi LED is GPIO 11; we had them swapped.
+> - GPIO 12 is USB 1 (front, USB 3.0) and GPIO 13 is USB 2; we had the triggers swapped.
+> - No switch LED register setup (needs a b53 patch).
+> - `kmod-brcmfmac` / `broadcom-wl` advice for 5 GHz is wrong; the path is `kmod-b43-next`.
+
 This directory contains the necessary files to build OpenWRT firmware for the Netgear R6400 v1 router (Board ID: U12H332T00_NETGEAR).
 
 ## Hardware Specifications
